@@ -1,3 +1,5 @@
+> **Archived.** Removed in version 2.0.0. See [Matt Pocock’s skills](https://github.com/mattpocock/skills) for the upstream version.
+
 ## What it does
 
 `codebase-design` fixes the words you use to design a module: **module**, **interface**, **depth**, **seam**, **adapter**, **leverage**, **locality**. It defines each one precisely, bans the loose substitutes ("component", "service", "API", "boundary"), and states the handful of principles that follow from them.

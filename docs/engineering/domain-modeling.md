@@ -1,3 +1,5 @@
+> **Archived.** Removed in version 2.0.0. See [Matt Pocock’s skills](https://github.com/mattpocock/skills) for the upstream version.
+
 ## What it does
 
 `domain-modeling` builds and sharpens a project's **ubiquitous language** while you are designing. It challenges a term that conflicts with the glossary, asks for a precise word where you used a vague one, and tests a relationship against a concrete scenario until the boundaries are exact.

@@ -4,12 +4,12 @@
     "name": "Jose Nino Rivera",
     "url": "https://www.junr03.com"
   },
-  "description": "Fork of Matt Pocock's skills adjusted for junr03's engineering flows.",
+  "description": "Personal agent skills maintained by junr03.",
   "plugins": [
     {
       "name": "junr03-skills",
       "source": "./",
-      "description": "Fork of Matt Pocock's agent skills for real engineering (grilling, spec/ticket flows, TDD, code review, domain modelling and more).",
+      "description": "Personal agent skills maintained by junr03.",
       "category": "engineering",
       "keywords": [
         "engineering",
