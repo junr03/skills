@@ -1,3 +1,5 @@
+> **Archived.** Removed in version 2.0.0. See [Matt Pocock’s skills](https://github.com/mattpocock/skills) for the upstream version.
+
 ## What it does
 
 `wizard` generates an interactive bash script that walks a human, step by step, through a manual procedure: wiring up third-party services, running a one-off migration, moving a project from state A to state B. It opens each URL, says what to click and copy, captures what comes back, and writes it into `.env` files and GitHub Actions secrets.

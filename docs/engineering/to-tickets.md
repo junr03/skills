@@ -1,3 +1,5 @@
+> **Archived.** Removed in version 2.0.0. See [Matt Pocock’s skills](https://github.com/mattpocock/skills) for the upstream version.
+
 ## What it does
 
 `to-tickets` takes a plan, a [spec](https://www.aihero.dev/ai-coding-dictionary/spec), or the conversation you are in, and breaks it into a set of **[tickets](https://www.aihero.dev/ai-coding-dictionary/ticket)** on your issue tracker. Each ticket declares its **blocking edges**: the other tickets that must finish before the ticket starts, except when a named, verified checkpoint is enough for specific dependent work to begin.

@@ -2,7 +2,7 @@
   "name": "junr03-skills",
   "version": "1.3.1",
   "private": true,
-  "description": "Fork of Matt Pocock's agent skills (github.com/mattpocock/skills), adjusted for junr03's engineering flows",
+  "description": "Personal agent skills maintained by junr03.",
   "repository": {
     "type": "git",
     "url": "https://github.com/junr03/skills"
