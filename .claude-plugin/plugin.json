@@ -18,5 +18,7 @@
     "domain-modeling",
     "productivity"
   ],
-  "skills": []
+  "skills": [
+    "./skills/engineering/gif-tui-demo"
+  ]
 }
