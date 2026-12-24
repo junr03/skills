@@ -1,0 +1,3 @@
+interface:
+  display_name: "TUI GIF Demo"
+  short_description: "Show TUI interactions with separate captions and keycaps"
